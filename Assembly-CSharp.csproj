@@ -64,6 +64,7 @@
   <ItemGroup>
     <Compile Include="Assets\Scripts\BatmobileController.cs" />
     <Compile Include="Assets\Scripts\BatmanStateController.cs" />
+    <Compile Include="Assets\Scripts\BatSignalController.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

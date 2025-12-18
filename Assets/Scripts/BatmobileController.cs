@@ -10,8 +10,8 @@ public class BatmobileController : MonoBehaviour
     {
         float speed = Input.GetKey(KeyCode.LeftShift) ? boostSpeed : normalSpeed;
 
-        float move = Input.GetAxis("Vertical") * speed * Time.deltaTime;
-        float turn = -Input.GetAxis("Horizontal") * rotationSpeed * Time.deltaTime;
+        float move = Input.GetAxis("Horizontal") * speed * Time.deltaTime;
+        float turn = -Input.GetAxis("Vertical") * rotationSpeed * Time.deltaTime;
 
         transform.Translate(Vector3.right * move);
         transform.Rotate(Vector3.forward * turn);
