@@ -24,6 +24,7 @@ public class BatSignalController : MonoBehaviour
 
         if (isOn)
         {
+            // small movement around to simulate light swaying
             transform.Rotate(Vector3.forward * rotationSpeed * Mathf.Sin(2 * Time.time) * Time.deltaTime);
             transform.Translate(Vector3.up * 0.1f * Mathf.Sin(Time.time) * Time.deltaTime);
         }

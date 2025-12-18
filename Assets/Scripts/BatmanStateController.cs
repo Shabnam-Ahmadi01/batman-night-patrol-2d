@@ -34,6 +34,7 @@ public class BatmanStateController : MonoBehaviour
         }
     }
 
+    // inout is set based on pressed key
     void HandleInput()
     {
         if (Input.GetKeyDown(KeyCode.N))
@@ -58,17 +59,17 @@ public class BatmanStateController : MonoBehaviour
         if (currentState == BatmanState.Normal)
         {
             movement.normalSpeed = 5f;
-            globalLight.intensity = 0.6f;
+            globalLight.intensity = 0.8f;
         }
         else if (currentState == BatmanState.Stealth)
         {
             movement.normalSpeed = 2.5f;
-            globalLight.intensity = 0.25f;
+            globalLight.intensity = 0.6f;
         }
         else if (currentState == BatmanState.Alert)
         {
             alarmAudio.Play();
-            alertLightRed.enabled = true;
+            alertLightRed.enabled = true; //starts by turning red on, HandleAlertBlinking will manage the rest
             alertLightBlue.enabled = false;
         }
     }

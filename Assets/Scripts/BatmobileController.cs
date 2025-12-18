@@ -6,6 +6,8 @@ public class BatmobileController : MonoBehaviour
     public float boostSpeed = 9f;
     public float rotationSpeed = 180f;
 
+    // goes left/right by A/D
+    // rotates by W/S
     void Update()
     {
         float speed = Input.GetKey(KeyCode.LeftShift) ? boostSpeed : normalSpeed;
